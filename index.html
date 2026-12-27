@@ -132,6 +132,9 @@ input,select,textarea{width:100%;padding:10px;margin:5px 0 11px;background:#0809
  .desktop-nav{display:flex;grid-column:1/-1;grid-row:3;justify-content:center;gap:clamp(16px,2vw,34px);padding:16px 24px;border-top:1px solid #72551c;border-bottom:1px solid #72551c;background:#0b0c0e}
  .desktop-nav a{color:#f0d17a;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}
  .page{grid-template-areas:"logo social" "logo phone" "nav nav" "redline redline" "areas areas" "hero hero" "features features" "actions actions" "sectionhead sectionhead" "service service" "project project" "info info" "note note"}
+ .page{grid-template-rows:auto auto auto 1px auto minmax(480px,70vh) auto auto auto auto auto auto auto;align-items:start}
+ .areas{align-self:start}
+ .areas span{align-self:start}
  .desktop-info{grid-area:info;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;width:min(1440px,calc(100% - 64px));margin:28px auto 8px}
  .desktop-info article{min-height:230px;padding:22px;border:1px solid #8b6925;border-radius:14px;background:linear-gradient(145deg,#1b1d20,#090a0c);box-shadow:0 8px 24px #0006}
  .desktop-info h2{margin:0 0 14px;color:#f0ca62;font-size:23px}
